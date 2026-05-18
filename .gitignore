@@ -1,0 +1,20 @@
+# Root-level ignores
+/.idea/
+*.iml
+*.log
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.*
+
+# Build and dependency artifacts
+/back-end/Dental-System/target/
+/front-end/dental-application/node_modules/
+/front-end/dental-application/build/
+
+# Local uploads and backups
+/uploads/
+/back-end/Dental-System/uploads/
+/springboot/back-ups/
